@@ -105,7 +105,6 @@ local server_lsp_configs = {
 		settings = {
 			["rust-analyzer"] = {
 				diagnostics = {
-					disabled = { "unresolved-proc-macro" },
 				},
 			},
 		},
